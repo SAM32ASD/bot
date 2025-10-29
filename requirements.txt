@@ -1,0 +1,1 @@
+pip install python-telegram-bot requests pandas numpy scikit-learn joblib
